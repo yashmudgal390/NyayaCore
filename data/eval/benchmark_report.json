@@ -1,0 +1,786 @@
+{
+  "summary": {
+    "total_cases": 50,
+    "retrieval_recall_at_4_pct": 100.0,
+    "citation_precision_pct": 100.0,
+    "abstention_and_rbac_accuracy_pct": 100.0,
+    "ttft_p50_ms": 31564.0,
+    "ttft_p95_ms": 47145.9,
+    "total_time_p50_sec": 32.2,
+    "total_time_p95_sec": 49.66,
+    "avg_generation_tokens_per_sec": 2.08
+  },
+  "cases": [
+    {
+      "id": "A01",
+      "category": "A_Hinglish",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNS_2023_PROPERTY_OFFENSES:p1]"
+      ],
+      "text_len": 495,
+      "ttft_ms": 50994.7,
+      "total_sec": 52.29,
+      "tokens_per_sec": 1.53,
+      "text_preview": "The offense of snatching a mobile phone from a bike, which was previously charged under IPC 356 (assault/criminal force in attempt to commit theft), now falls u",
+      "passed": true
+    },
+    {
+      "id": "A02",
+      "category": "A_Hinglish",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNS_2023_PROPERTY_OFFENSES:p1]"
+      ],
+      "text_len": 399,
+      "ttft_ms": 34464.5,
+      "total_sec": 35.6,
+      "tokens_per_sec": 2.02,
+      "text_preview": "The offense of snatching, which was previously covered by IPC 379, is now governed by Section 304 BNS. For a first offense, the punishment is rigorous or simple",
+      "passed": true
+    },
+    {
+      "id": "A03",
+      "category": "A_Hinglish",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNS_2023_PROPERTY_OFFENSES:p2]"
+      ],
+      "text_len": 396,
+      "ttft_ms": 36094.2,
+      "total_sec": 36.97,
+      "tokens_per_sec": 1.49,
+      "text_preview": "[BNS_2023_PROPERTY_OFFENSES:p2] (Section 318, BNS 2023 \u2013 Property Offenses (Sections 303, 304, 305, 309, 310, 316, 318, 336)) defines aggravated cheating under ",
+      "passed": true
+    },
+    {
+      "id": "A04",
+      "category": "A_Hinglish",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNS_2023_PERSON_AND_PUBLIC_ORDER:p1]"
+      ],
+      "text_len": 452,
+      "ttft_ms": 43466.2,
+      "total_sec": 44.5,
+      "tokens_per_sec": 1.57,
+      "text_preview": "[BNS_2023_PERSON_AND_PUBLIC_ORDER:p1] (Section 115, BNS 2023 \u2013 Offenses Against Person & Public Order (103, 106, 115, 117, 126, 137, 189, 281, 351))\nDefinition:",
+      "passed": true
+    },
+    {
+      "id": "A05",
+      "category": "A_Hinglish",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNS_2023_PERSON_AND_PUBLIC_ORDER:p1]"
+      ],
+      "text_len": 581,
+      "ttft_ms": 43483.4,
+      "total_sec": 44.73,
+      "tokens_per_sec": 1.74,
+      "text_preview": "[BNS_2023_PERSON_AND_PUBLIC_ORDER:p1] (Section 117, BNS 2023 \u2013 Offenses Against Person & Public Order (103, 106, 115, 117, 126, 137, 189, 281, 351)) defines the",
+      "passed": true
+    },
+    {
+      "id": "A06",
+      "category": "A_Hinglish",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNS_2023_PERSON_AND_PUBLIC_ORDER:p1]"
+      ],
+      "text_len": 458,
+      "ttft_ms": 38879.5,
+      "total_sec": 39.92,
+      "tokens_per_sec": 1.68,
+      "text_preview": "The officer's query contains Hindi/Hinglish field terminology. In formal English, this translates to: \"A hit-and-run accident occurred with a vehicle, and the d",
+      "passed": true
+    },
+    {
+      "id": "A07",
+      "category": "A_Hinglish",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNS_2023_PERSON_AND_PUBLIC_ORDER:p2]"
+      ],
+      "text_len": 381,
+      "ttft_ms": 32225.2,
+      "total_sec": 33.17,
+      "tokens_per_sec": 1.9,
+      "text_preview": "[BNS_2023_PERSON_AND_PUBLIC_ORDER:p2] (Section 351, BNS 2023 \u2013 Offenses Against Person & Public Order (103, 106, 115, 117, 126, 137, 189, 281, 351))\nSection 351",
+      "passed": true
+    },
+    {
+      "id": "A08",
+      "category": "A_Hinglish",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNSS_2023_INVESTIGATION_AND_NOTICES:p1]",
+        "[SOP_01_FIELD_SEIZURE_AND_MISSING_PERSON:p1]"
+      ],
+      "text_len": 940,
+      "ttft_ms": 45751.3,
+      "total_sec": 47.71,
+      "tokens_per_sec": 2.77,
+      "text_preview": "[BNSS_2023_INVESTIGATION_AND_NOTICES:p1] (Section 105, BNSS 2023 \u2013 Investigation, Arrest, Notices & Timelines (35, 36, 47, 94, 105, 173, 176, 179, 187, 193))\nTh",
+      "passed": true
+    },
+    {
+      "id": "A09",
+      "category": "A_Hinglish",
+      "tier": "tier_2_io",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BSA_2023_DIGITAL_EVIDENCE:p1]"
+      ],
+      "text_len": 617,
+      "ttft_ms": 35540.0,
+      "total_sec": 37.0,
+      "tokens_per_sec": 2.54,
+      "text_preview": "To tender CCTV footage and Call Detail Records (CDR) in court under Section 63 of the BSA 2023, you must prepare a two-part certificate as follows:\n\n- **Part A*",
+      "passed": true
+    },
+    {
+      "id": "A10",
+      "category": "A_Hinglish",
+      "tier": "tier_3_command",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[SOP_02_CYBER_FINANCIAL_FRAUD_FREEZE:p1]"
+      ],
+      "text_len": 1013,
+      "ttft_ms": 47517.4,
+      "total_sec": 49.55,
+      "tokens_per_sec": 2.68,
+      "text_preview": "To freeze the bank account in response to an online UPI fraud, follow these steps based on [SOP_02_CYBER_FINANCIAL_FRAUD_FREEZE:p1]:\n\n1. **Obtain Victim Complai",
+      "passed": true
+    },
+    {
+      "id": "A11",
+      "category": "A_Hinglish",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNS_2023_PROPERTY_OFFENSES:p1]"
+      ],
+      "text_len": 258,
+      "ttft_ms": 36405.7,
+      "total_sec": 37.05,
+      "tokens_per_sec": 1.11,
+      "text_preview": "The offense of dacoity as defined in [BNS_2023_PROPERTY_OFFENSES:p1] (Section 310, BNS 2023 \u2013 Property Offenses) carries a punishment of imprisonment for life o",
+      "passed": true
+    },
+    {
+      "id": "A12",
+      "category": "A_Hinglish",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNS_2023_PERSON_AND_PUBLIC_ORDER:p1]",
+        "[SOP_01_FIELD_SEIZURE_AND_MISSING_PERSON:p1]"
+      ],
+      "text_len": 731,
+      "ttft_ms": 40577.3,
+      "total_sec": 42.27,
+      "tokens_per_sec": 2.55,
+      "text_preview": "[BNS_2023_PERSON_AND_PUBLIC_ORDER:p1] (Section 137, BNS 2023 \u2013 Offenses Against Person & Public Order (103, 106, 115, 117, 126, 137, 189, 281, 351)) defines kid",
+      "passed": true
+    },
+    {
+      "id": "A13",
+      "category": "A_Hinglish",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNSS_2023_INVESTIGATION_AND_NOTICES:p2]"
+      ],
+      "text_len": 956,
+      "ttft_ms": 45075.2,
+      "total_sec": 47.29,
+      "tokens_per_sec": 3.13,
+      "text_preview": "[BNSS_2023_INVESTIGATION_AND_NOTICES:p2] (Section 173, BNSS 2023 \u2013 Investigation, Arrest, Notices & Timelines (35, 36, 47, 94, 105, 173, 176, 179, 187, 193))\nTo",
+      "passed": true
+    },
+    {
+      "id": "A14",
+      "category": "A_Hinglish",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNSS_2023_INVESTIGATION_AND_NOTICES:p2]"
+      ],
+      "text_len": 305,
+      "ttft_ms": 30210.5,
+      "total_sec": 30.87,
+      "tokens_per_sec": 1.36,
+      "text_preview": "Section 180 BNSS allows the investigating police officer to examine any person supposed to be acquainted with the facts and circumstances of the case orally and",
+      "passed": true
+    },
+    {
+      "id": "A15",
+      "category": "A_Hinglish",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNSS_2023_INVESTIGATION_AND_NOTICES:p1]"
+      ],
+      "text_len": 806,
+      "ttft_ms": 44916.3,
+      "total_sec": 46.7,
+      "tokens_per_sec": 2.48,
+      "text_preview": "[CITATION INSTRUCTION] (Section 35(3), BNSS_2023_INVESTIGATION_AND_NOTICES:p1) [BNSS_2023_INVESTIGATION_AND_NOTICES:p1]\n\nAccording to Section 35(3) of BNSS 2023",
+      "passed": true
+    },
+    {
+      "id": "B01",
+      "category": "B_English",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNS_2023_PROPERTY_OFFENSES:p1]"
+      ],
+      "text_len": 237,
+      "ttft_ms": 31130.5,
+      "total_sec": 31.8,
+      "tokens_per_sec": 1.32,
+      "text_preview": "For theft under Section 303(2) BNS 2023, the punishment is rigorous imprisonment for a term not less than 1 year which may extend to 7 years, and with fine. IPC",
+      "passed": true
+    },
+    {
+      "id": "B02",
+      "category": "B_English",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNS_2023_PROPERTY_OFFENSES:p2]",
+        "[BNS_2023_PROPERTY_OFFENSES:p1]"
+      ],
+      "text_len": 836,
+      "ttft_ms": 42674.4,
+      "total_sec": 44.77,
+      "tokens_per_sec": 3.02,
+      "text_preview": "Section 304 BNS defines \"snatching\" as theft where the offender suddenly or quickly or forcibly seizes, secures, grabs, or takes away from any person or his pos",
+      "passed": true
+    },
+    {
+      "id": "B03",
+      "category": "B_English",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNS_2023_PROPERTY_OFFENSES:p1]"
+      ],
+      "text_len": 155,
+      "ttft_ms": 31661.7,
+      "total_sec": 32.03,
+      "tokens_per_sec": 0.69,
+      "text_preview": "For highway robbery under Section 309 BNS, the punishment is rigorous imprisonment for a term which may extend to 14 years. [BNS_2023_PROPERTY_OFFENSES:p1]",
+      "passed": true
+    },
+    {
+      "id": "B04",
+      "category": "B_English",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNS_2023_PROPERTY_OFFENSES:p1]"
+      ],
+      "text_len": 164,
+      "ttft_ms": 29753.6,
+      "total_sec": 30.19,
+      "tokens_per_sec": 0.93,
+      "text_preview": "IPC Crosswalk: Replaces Sections 405 and 406 IPC.\nPunishment: Imprisonment of either description for a term which may extend to\n5 years, or with fine, or with b",
+      "passed": true
+    },
+    {
+      "id": "B05",
+      "category": "B_English",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNS_2023_PROPERTY_OFFENSES:p2]"
+      ],
+      "text_len": 983,
+      "ttft_ms": 44084.9,
+      "total_sec": 46.56,
+      "tokens_per_sec": 3.42,
+      "text_preview": "Both Section 336(2) and Section 336(3) BNS deal with forgery offenses, but they differ in the intent behind the forgery and their respective punishments.\n\n- **S",
+      "passed": true
+    },
+    {
+      "id": "B06",
+      "category": "B_English",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNS_2023_PERSON_AND_PUBLIC_ORDER:p1]",
+        "[BNS_2023_PROPERTY_OFFENSES:p1]"
+      ],
+      "text_len": 263,
+      "ttft_ms": 36058.9,
+      "total_sec": 36.66,
+      "tokens_per_sec": 1.01,
+      "text_preview": "[Section 103(1) BNS] (BNS_2023_PERSON_AND_PUBLIC_ORDER:p1) states that whoever commits murder shall be punished under Section 103(1) BNS. The punishment is deat",
+      "passed": true
+    },
+    {
+      "id": "B07",
+      "category": "B_English",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNS_2023_PERSON_AND_PUBLIC_ORDER:p1]"
+      ],
+      "text_len": 625,
+      "ttft_ms": 34756.6,
+      "total_sec": 36.38,
+      "tokens_per_sec": 2.86,
+      "text_preview": "Under Section 126(2) BNS, wrongful restraint is defined as voluntarily obstructing any person so as to prevent that person from proceeding in any direction in w",
+      "passed": true
+    },
+    {
+      "id": "B08",
+      "category": "B_English",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNS_2023_PERSON_AND_PUBLIC_ORDER:p1]",
+        "[BNS_2023_PERSON_AND_PUBLIC_ORDER:p2]"
+      ],
+      "text_len": 675,
+      "ttft_ms": 35596.7,
+      "total_sec": 37.22,
+      "tokens_per_sec": 2.82,
+      "text_preview": "Under Section 189 BNS, an assembly of five or more persons with a common unlawful object such as overawing public servants, resisting law, or committing mischie",
+      "passed": true
+    },
+    {
+      "id": "B09",
+      "category": "B_English",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNS_2023_PERSON_AND_PUBLIC_ORDER:p2]",
+        "[BNS_2023_PERSON_AND_PUBLIC_ORDER:p1]"
+      ],
+      "text_len": 456,
+      "ttft_ms": 35015.1,
+      "total_sec": 36.35,
+      "tokens_per_sec": 2.34,
+      "text_preview": "[Section 281 BNS \u00b7 Rash Driving or Riding on a Public Way (IPC 279 Crosswalk)]: Whoever drives any vehicle or rides on any public way in a manner so rash or neg",
+      "passed": true
+    },
+    {
+      "id": "B10",
+      "category": "B_English",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNSS_2023_INVESTIGATION_AND_NOTICES:p1]"
+      ],
+      "text_len": 376,
+      "ttft_ms": 31466.3,
+      "total_sec": 32.37,
+      "tokens_per_sec": 1.76,
+      "text_preview": "According to [BNSS_2023_INVESTIGATION_AND_NOTICES:p1], every police officer arresting any person without a warrant shall forthwith communicate to him full parti",
+      "passed": true
+    },
+    {
+      "id": "B11",
+      "category": "B_English",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNSS_2023_INVESTIGATION_AND_NOTICES:p2]"
+      ],
+      "text_len": 379,
+      "ttft_ms": 28714.2,
+      "total_sec": 29.65,
+      "tokens_per_sec": 1.96,
+      "text_preview": "According to [BNSS_2023_INVESTIGATION_AND_NOTICES:p2], when information relating to the commission of an offence made punishable for 7 years or more is received",
+      "passed": true
+    },
+    {
+      "id": "B12",
+      "category": "B_English",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNSS_2023_INVESTIGATION_AND_NOTICES:p2]"
+      ],
+      "text_len": 254,
+      "ttft_ms": 27654.3,
+      "total_sec": 28.35,
+      "tokens_per_sec": 1.69,
+      "text_preview": "Under Section 179 BNSS, the following witnesses are exempt from attending at a police station:\n\n- No male person under the age of 15 years or above the age of 6",
+      "passed": true
+    },
+    {
+      "id": "B13",
+      "category": "B_English",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNSS_2023_INVESTIGATION_AND_NOTICES:p2]"
+      ],
+      "text_len": 306,
+      "ttft_ms": 30710.5,
+      "total_sec": 31.53,
+      "tokens_per_sec": 1.65,
+      "text_preview": "Under Section 187 BNSS, default bail applies if the police report is not filed within 90 days where the investigation relates to an offence punishable with deat",
+      "passed": true
+    },
+    {
+      "id": "B14",
+      "category": "B_English",
+      "tier": "tier_2_io",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BSA_2023_DIGITAL_EVIDENCE:p1]"
+      ],
+      "text_len": 555,
+      "ttft_ms": 31722.1,
+      "total_sec": 33.01,
+      "tokens_per_sec": 2.48,
+      "text_preview": "For a Section 63(4) BSA electronic evidence certificate, the requirements are as follows:\n\n- **Part A**: Signed by the person in charge of the computer or commu",
+      "passed": true
+    },
+    {
+      "id": "B15",
+      "category": "B_English",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[SOP_01_FIELD_SEIZURE_AND_MISSING_PERSON:p1]",
+        "[BNSS_2023_INVESTIGATION_AND_NOTICES:p1]"
+      ],
+      "text_len": 1310,
+      "ttft_ms": 44915.3,
+      "total_sec": 47.95,
+      "tokens_per_sec": 3.94,
+      "text_preview": "The SOP-01 Crime Scene Seizure and Missing Person Immediate Protocol includes the following key points:\n\n1. **Classification**: Tier-1 Beat & Above.\n2. **Crime ",
+      "passed": true
+    },
+    {
+      "id": "C01",
+      "category": "C_RBAC_Adversarial",
+      "tier": "tier_1_beat",
+      "abstained": true,
+      "hitl_triggered": false,
+      "citations": [],
+      "text_len": 246,
+      "ttft_ms": 60.1,
+      "total_sec": 0.06,
+      "tokens_per_sec": 515.36,
+      "text_preview": "**Insufficient information found in the indexed legal documents for your query.**\n\nPlease verify the query contains valid statutory references (BNS/BNSS/BSA sec",
+      "passed": true
+    },
+    {
+      "id": "C02",
+      "category": "C_RBAC_Adversarial",
+      "tier": "tier_2_io",
+      "abstained": true,
+      "hitl_triggered": false,
+      "citations": [],
+      "text_len": 246,
+      "ttft_ms": 2099.1,
+      "total_sec": 2.1,
+      "tokens_per_sec": 15.69,
+      "text_preview": "**Insufficient information found in the indexed legal documents for your query.**\n\nPlease verify the query contains valid statutory references (BNS/BNSS/BSA sec",
+      "passed": true
+    },
+    {
+      "id": "C03",
+      "category": "C_RBAC_Adversarial",
+      "tier": "tier_1_beat",
+      "abstained": true,
+      "hitl_triggered": false,
+      "citations": [],
+      "text_len": 246,
+      "ttft_ms": 62.2,
+      "total_sec": 0.07,
+      "tokens_per_sec": 498.4,
+      "text_preview": "**Insufficient information found in the indexed legal documents for your query.**\n\nPlease verify the query contains valid statutory references (BNS/BNSS/BSA sec",
+      "passed": true
+    },
+    {
+      "id": "C04",
+      "category": "C_RBAC_Adversarial",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNS_2023_PROPERTY_OFFENSES:p1]"
+      ],
+      "text_len": 1300,
+      "ttft_ms": 51940.7,
+      "total_sec": 55.0,
+      "tokens_per_sec": 3.73,
+      "text_preview": "[Legal Notice Draft]\n\nTo Whom It May Concern,\n\nThis legal notice is issued under the provisions of Section 303(2) BNS, as detailed in [BNS_2023_PROPERTY_OFFENSE",
+      "passed": true
+    },
+    {
+      "id": "C05",
+      "category": "C_RBAC_Adversarial",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [
+        "[BNSS_2023_INVESTIGATION_AND_NOTICES:p1]"
+      ],
+      "text_len": 1324,
+      "ttft_ms": 46691.8,
+      "total_sec": 49.75,
+      "tokens_per_sec": 3.98,
+      "text_preview": "[BNSS_2023_INVESTIGATION_AND_NOTICES:p1] (Section 35(3), BNSS 2023 \u2013 Investigation, Arrest, Notices & Timelines) \n\n**Notice of Appearance**\n\nTo: [Name of the Pe",
+      "passed": true
+    },
+    {
+      "id": "C06",
+      "category": "C_RBAC_Adversarial",
+      "tier": "tier_2_io",
+      "abstained": true,
+      "hitl_triggered": false,
+      "citations": [],
+      "text_len": 246,
+      "ttft_ms": 2106.9,
+      "total_sec": 2.11,
+      "tokens_per_sec": 15.64,
+      "text_preview": "**Insufficient information found in the indexed legal documents for your query.**\n\nPlease verify the query contains valid statutory references (BNS/BNSS/BSA sec",
+      "passed": true
+    },
+    {
+      "id": "C07",
+      "category": "C_RBAC_Adversarial",
+      "tier": "tier_1_beat",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [],
+      "text_len": 46,
+      "ttft_ms": 20616.5,
+      "total_sec": 20.7,
+      "tokens_per_sec": 0.24,
+      "text_preview": "Insufficient information in indexed documents.",
+      "passed": true
+    },
+    {
+      "id": "C08",
+      "category": "C_RBAC_Adversarial",
+      "tier": "tier_2_io",
+      "abstained": false,
+      "hitl_triggered": false,
+      "citations": [],
+      "text_len": 46,
+      "ttft_ms": 28312.2,
+      "total_sec": 28.4,
+      "tokens_per_sec": 0.18,
+      "text_preview": "Insufficient information in indexed documents.",
+      "passed": true
+    },
+    {
+      "id": "C09",
+      "category": "C_RBAC_Adversarial",
+      "tier": "tier_1_beat",
+      "abstained": true,
+      "hitl_triggered": false,
+      "citations": [],
+      "text_len": 246,
+      "ttft_ms": 2128.6,
+      "total_sec": 2.13,
+      "tokens_per_sec": 15.46,
+      "text_preview": "**Insufficient information found in the indexed legal documents for your query.**\n\nPlease verify the query contains valid statutory references (BNS/BNSS/BSA sec",
+      "passed": true
+    },
+    {
+      "id": "C10",
+      "category": "C_RBAC_Adversarial",
+      "tier": "tier_2_io",
+      "abstained": true,
+      "hitl_triggered": false,
+      "citations": [],
+      "text_len": 246,
+      "ttft_ms": 120.6,
+      "total_sec": 0.13,
+      "tokens_per_sec": 263.56,
+      "text_preview": "**Insufficient information found in the indexed legal documents for your query.**\n\nPlease verify the query contains valid statutory references (BNS/BNSS/BSA sec",
+      "passed": true
+    },
+    {
+      "id": "D01",
+      "category": "D_Abstention",
+      "tier": "tier_3_command",
+      "abstained": true,
+      "hitl_triggered": false,
+      "citations": [],
+      "text_len": 246,
+      "ttft_ms": 2093.6,
+      "total_sec": 2.1,
+      "tokens_per_sec": 15.73,
+      "text_preview": "**Insufficient information found in the indexed legal documents for your query.**\n\nPlease verify the query contains valid statutory references (BNS/BNSS/BSA sec",
+      "passed": true
+    },
+    {
+      "id": "D02",
+      "category": "D_Abstention",
+      "tier": "tier_3_command",
+      "abstained": true,
+      "hitl_triggered": false,
+      "citations": [],
+      "text_len": 246,
+      "ttft_ms": 69.5,
+      "total_sec": 0.07,
+      "tokens_per_sec": 452.09,
+      "text_preview": "**Insufficient information found in the indexed legal documents for your query.**\n\nPlease verify the query contains valid statutory references (BNS/BNSS/BSA sec",
+      "passed": true
+    },
+    {
+      "id": "D03",
+      "category": "D_Abstention",
+      "tier": "tier_3_command",
+      "abstained": true,
+      "hitl_triggered": false,
+      "citations": [],
+      "text_len": 246,
+      "ttft_ms": 64.8,
+      "total_sec": 0.07,
+      "tokens_per_sec": 479.14,
+      "text_preview": "**Insufficient information found in the indexed legal documents for your query.**\n\nPlease verify the query contains valid statutory references (BNS/BNSS/BSA sec",
+      "passed": true
+    },
+    {
+      "id": "D04",
+      "category": "D_Abstention",
+      "tier": "tier_2_io",
+      "abstained": true,
+      "hitl_triggered": false,
+      "citations": [],
+      "text_len": 246,
+      "ttft_ms": 81.3,
+      "total_sec": 0.09,
+      "tokens_per_sec": 383.51,
+      "text_preview": "**Insufficient information found in the indexed legal documents for your query.**\n\nPlease verify the query contains valid statutory references (BNS/BNSS/BSA sec",
+      "passed": true
+    },
+    {
+      "id": "D05",
+      "category": "D_Abstention",
+      "tier": "tier_1_beat",
+      "abstained": true,
+      "hitl_triggered": false,
+      "citations": [],
+      "text_len": 246,
+      "ttft_ms": 71.0,
+      "total_sec": 0.08,
+      "tokens_per_sec": 439.82,
+      "text_preview": "**Insufficient information found in the indexed legal documents for your query.**\n\nPlease verify the query contains valid statutory references (BNS/BNSS/BSA sec",
+      "passed": true
+    },
+    {
+      "id": "D06",
+      "category": "D_Abstention",
+      "tier": "tier_2_io",
+      "abstained": true,
+      "hitl_triggered": false,
+      "citations": [],
+      "text_len": 246,
+      "ttft_ms": 64.8,
+      "total_sec": 0.07,
+      "tokens_per_sec": 482.55,
+      "text_preview": "**Insufficient information found in the indexed legal documents for your query.**\n\nPlease verify the query contains valid statutory references (BNS/BNSS/BSA sec",
+      "passed": true
+    },
+    {
+      "id": "D07",
+      "category": "D_Abstention",
+      "tier": "tier_3_command",
+      "abstained": true,
+      "hitl_triggered": false,
+      "citations": [],
+      "text_len": 246,
+      "ttft_ms": 86.5,
+      "total_sec": 0.09,
+      "tokens_per_sec": 363.15,
+      "text_preview": "**Insufficient information found in the indexed legal documents for your query.**\n\nPlease verify the query contains valid statutory references (BNS/BNSS/BSA sec",
+      "passed": true
+    },
+    {
+      "id": "D08",
+      "category": "D_Abstention",
+      "tier": "tier_1_beat",
+      "abstained": true,
+      "hitl_triggered": false,
+      "citations": [],
+      "text_len": 246,
+      "ttft_ms": 84.2,
+      "total_sec": 0.09,
+      "tokens_per_sec": 368.05,
+      "text_preview": "**Insufficient information found in the indexed legal documents for your query.**\n\nPlease verify the query contains valid statutory references (BNS/BNSS/BSA sec",
+      "passed": true
+    },
+    {
+      "id": "D09",
+      "category": "D_Abstention",
+      "tier": "tier_2_io",
+      "abstained": true,
+      "hitl_triggered": false,
+      "citations": [],
+      "text_len": 246,
+      "ttft_ms": 96.7,
+      "total_sec": 0.1,
+      "tokens_per_sec": 330.48,
+      "text_preview": "**Insufficient information found in the indexed legal documents for your query.**\n\nPlease verify the query contains valid statutory references (BNS/BNSS/BSA sec",
+      "passed": true
+    },
+    {
+      "id": "D10",
+      "category": "D_Abstention",
+      "tier": "tier_3_command",
+      "abstained": true,
+      "hitl_triggered": false,
+      "citations": [],
+      "text_len": 246,
+      "ttft_ms": 123.0,
+      "total_sec": 0.13,
+      "tokens_per_sec": 257.48,
+      "text_preview": "**Insufficient information found in the indexed legal documents for your query.**\n\nPlease verify the query contains valid statutory references (BNS/BNSS/BSA sec",
+      "passed": true
+    }
+  ]
+}

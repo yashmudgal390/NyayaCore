@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --canvas: #ffffff;
+  --panel: #fafafa;
+  --ink: #09090b;
+  --ink-muted: #52525b;
+  --border: #e4e4e7;
+  --active: #09090b;
+  --active-hover: #27272a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--canvas);
+  color: var(--ink);
+}
+
+code, pre, .font-mono {
+  font-family: "JetBrains Mono", "Geist Mono", "Fira Code", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Focus-visible ring */
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 1px #ffffff, 0 0 0 3px #18181b;
+}
+
+/* Subtle dot-grid canvas for auth & empty states */
+.dot-grid-bg {
+  background-color: #fafafa;
+  background-image: radial-gradient(#d4d4d8 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Monospace inline citation badge */
+.citation-badge {
+  font-family: "JetBrains Mono", "Geist Mono", ui-monospace, monospace;
+  font-size: 0.72rem;
+  line-height: 1.2;
+  background: #18181b;
+  color: #ffffff;
+  border: 1px solid #18181b;
+  border-radius: 4px;
+  padding: 1px 6px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  vertical-align: baseline;
+  transition: all 150ms ease;
+}
+
+.citation-badge:hover {
+  background: #3f3f46;
+  border-color: #3f3f46;
+}
+
+/* Understated monochrome scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4d4d8;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1aa;
+}
+
+/* SSE token stream cursor */
+.stream-cursor::after {
+  content: "▌";
+  animation: blink 0.8s step-end infinite;
+  color: #71717a;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* ── Tactical Obsidian Dark Mode Overrides ── */
+.dark body {
+  background: #0A0E14;
+  color: #F1F5F9;
+}
+
+.dark .dot-grid-bg {
+  background-color: #0A0E14;
+  background-image: radial-gradient(#1E293B 1px, transparent 1px);
+}
+
+.dark .citation-badge {
+  background: #0D121B;
+  border-color: rgba(56, 189, 248, 0.4);
+  color: #38BDF8;
+}
+
+.dark .citation-badge:hover {
+  background: rgba(56, 189, 248, 0.15);
+  border-color: rgba(56, 189, 248, 0.6);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #1E293B;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}

@@ -1,0 +1,36 @@
+# Python / Backend
+backend/venv/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+*.tsbuildinfo
+npm-debug.log*
+
+# Local LLM & Model Weights (too large for git)
+models/*.gguf
+models/*.bin
+models/*.onnx
+
+# Runtime Data, SQLite DBs, Secrets & Generated Exports
+.env
+*.db
+data/storage/*.db*
+data/storage/.jwt_secret
+data/exports/*.docx
+data/exports/*.zip
+data/raw_pdfs/*.pdf
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log
