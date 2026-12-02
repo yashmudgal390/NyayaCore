@@ -21,7 +21,9 @@
 
 > **Demo Video:** Replace the link below with your GitHub MP4 attachment URL (drag and drop your `.mp4` directly into a GitHub README editor to auto-embed an inline player) or your hosted demo video URL.
 
-https://github.com/user-attachments/assets/PASTE_YOUR_VIDEO_LINK_HERE
+
+https://github.com/user-attachments/assets/fa8b417a-ebf6-4d03-9e9e-48285618b827
+
 
 <!-- Alternative clickable badge/link if hosting externally (e.g., LinkedIn / Google Drive / YouTube):
 ▶️ **[Watch the 90-Second End-to-End Demo Video](PASTE_YOUR_EXTERNAL_VIDEO_URL_HERE)**
